@@ -467,4 +467,5 @@
      <!-- Path to fast charging status file to detect whether an oem fast charger is active -->
     <string name="config_oemFastChargerStatusPath" translatable="false">"/sys/class/oplus_chg/battery/fast_charge"</string>
 
+    <integer name="config_powerInsightCurrentDivisor">-1</integer>
 </resources>
